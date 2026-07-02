@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सूर्यपुरा ग्राम विकास पोर्टल</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <i class="fa-solid fa-sun-plant-wilt brand-icon"></i>
+            <span>सूर्यपुरा <span>पोर्टल</span></span>
+        </div>
+        <div class="voice-search-btn" onclick="startVoice()">
+            <i class="fa-solid fa-microphone"></i> बोलकर खोजें
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="leader-badge">
+                <i class="fa-solid fa-user-tie"></i> हमारे विकास दूत: रामचरण जी (सरपंच)
+            </div>
+            <h1>"बदलेगा सोच, बदलेगा सूर्यपुरा"</h1>
+            <p>शिक्षा, समृद्धि और डिजिटल पहचान के साथ हमारा गाँव बढ़ रहा है प्रगति की ओर।</p>
+            <div class="cta-container">
+                <button class="btn btn-primary"><i class="fa-solid fa-circle-info"></i> विकास कार्य देखें</button>
+                <button class="btn btn-secondary" onclick="showAlert()"><i class="fa-solid fa-address-card"></i> डिजिटल पहचान पत्र</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="themes-grid">
+        <div class="theme-card">
+            <i class="fa-solid fa-graduation-cap text-edu"></i>
+            <h3>स्मार्ट शिक्षा</h3>
+        </div>
+        <div class="theme-card">
+            <i class="fa-solid fa-wheat-awn text-farm"></i>
+            <h3>किसान समृद्धि</h3>
+        </div>
+        <div class="theme-card">
+            <i class="fa-solid fa-road text-road"></i>
+            <h3>पक्की सड़कें</h3>
+        </div>
+        <div class="theme-card">
+            <i class="fa-solid fa-id-card text-digi"></i>
+            <h3>डिजिटल पंचायत</h3>
+        </div>
+    </section>
+
+    <section class="social-posts-section">
+        <h2 class="section-title"><i class="fa-solid fa-share-nodes"></i> सूर्यपुरा सोशल चौपाल</h2>
+        <div class="posts-container">
+            
+            <div class="social-post">
+                <div class="post-header">
+                    <div class="post-avatar"><i class="fa-solid fa-tractor"></i></div>
+                    <div>
+                        <h4>सूर्यपुरा कृषि मित्र</h4>
+                        <span class="post-time">2 घंटे पहले</span>
+                    </div>
+                </div>
+                <div class="post-body">
+                    <p>कृषि विज्ञान केंद्र के सहयोग से आज गाँव के 45 किसानों को आधुनिक ड्रिप इरिगेशन (टपक सिंचाई) किट बांटी गई। पानी की बचत, दोगुनी उपज! 🌾🚜</p>
+                    <div class="post-image-placeholder farm-bg">
+                        <span>[फसल और मुस्कुराते किसान की लाइव तस्वीर]</span>
+                    </div>
+                </div>
+                <div class="post-actions">
+                    <button class="like-btn" onclick="toggleLike(this)"><i class="fa-regular fa-heart"></i> <span>142</span></button>
+                    <button><i class="fa-regular fa-comment"></i> 24</button>
+                </div>
+            </div>
+
+            <div class="social-post">
+                <div class="post-header">
+                    <div class="post-avatar"><i class="fa-solid fa-school"></i></div>
+                    <div>
+                        <h4>डिजिटल पाठशाला सूर्यपुरा</h4>
+                        <span class="post-time">कल दोपहर</span>
+                    </div>
+                </div>
+                <div class="post-body">
+                    <p>हमारी बेटियों ने रचा इतिहास! राजकीय विद्यालय की डिजिटल लैब में कोडिंग सीखकर कोमल और आरती ने अपना पहला वेब ऐप बनाया। गर्व है! 💻✨</p>
+                    <div class="post-image-placeholder edu-bg">
+                        <span>[कंप्यूटर लैब में पढ़ती बेटियों की लाइव तस्वीर]</span>
+                    </div>
+                </div>
+                <div class="post-actions">
+                    <button class="like-btn" onclick="toggleLike(this)"><i class="fa-regular fa-heart"></i> <span>289</span></button>
+                    <button><i class="fa-regular fa-comment"></i> 56</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
